@@ -1,0 +1,3 @@
+Projet choisi : Application MERN de création de notes
+Travail : Seule
+Sujet du dépôt : "MERN-NotesApp"
